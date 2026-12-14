@@ -285,7 +285,7 @@ jobs:
           #- { swift-version: 6.2, swift-branch: swift-6.2.4-release, swift-tag: 6.2.4-RELEASE }
           - { swift-version: 6.3, swift-branch: swift-6.3-release, swift-tag: 6.3-RELEASE }
           - { swift-version: 6.4, swift-branch: swift-6.4.3-release, swift-tag: 6.4.3-RELEASE }
-    runs-on: windows-latest
+    runs-on: windows-2025
     timeout-minutes: 60
     steps:
       - name: Install Windows Swift toolchain
